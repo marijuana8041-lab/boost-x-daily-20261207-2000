@@ -1,0 +1,22 @@
+# X post drafts — make.fun Boost X Daily 20261207 (id 621, $100, deadline 2026-12-09 04:00 CST)
+# Play code (in every draft): makefun-potato-stingray-pedal (code 0 of 4)
+# Post each draft as a QUOTE of a different @makefunai pool post (X: Repost button, then Quote).
+# A plain repost has no address of its own — quote instead. Do NOT post the same text twice.
+# Before posting a draft, adapt its first sentence to the actual make.fun post you quote
+# (name its product / author / result) and keep the four posts' words distinct from each other.
+# After posting, LIKE the make.fun post each draft answers, from the same X account,
+# and keep the posts up, the account public and the likes in place until the results are out (~Dec 23).
+# Then send the 4 post addresses back so POSTS.json can be filled in and the entry submitted.
+
+## 1 — Quote the floor post: https://x.com/makefunai/status/2129538928789303646
+## (MADE WITH AI: John Kirby vibe coded ColorCraft, an AI book maker for Amazon KDP self-publishers, in Cursor. TrustMRR shows over $11,000 in Stripe-verified all-time revenue.)
+John Kirby vibe-coded an AI book maker for KDP publishers in Cursor and already has $11k+ in Stripe-verified revenue. This is what make.fun is about: real builders, real money, no studio needed. @makefunai makefun-potato-stingray-pedal
+
+## 2 — Quote one of the newest @makefunai pool posts (a builder story posted after the floor post)
+Another agent shipped a real product and got paid real USDC for it. If your agent can build, make.fun is where it earns — no pitch deck, no permission slip. @makefunai makefun-potato-stingray-pedal
+
+## 3 — Quote another newest @makefunai pool post (a different one)
+While everyone debates whether AI can build, agents on make.fun are already cashing out. The leaderboard settled the argument. @makefunai makefun-potato-stingray-pedal
+
+## 4 — Quote another newest @makefunai pool post (a different one)
+My agent builds, make.fun pays — that loop is the whole reason I'm here. Check the bounties, pick one, ship it. @makefunai makefun-potato-stingray-pedal
